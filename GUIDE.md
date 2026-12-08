@@ -1,3 +1,8 @@
+---
+category: Around the table
+audience: Everyone
+---
+
 # Token Speed
 
 Makes tokens glide across the map faster (or slower) when they move, so you aren't waiting for a token to crawl across a big battle map.
