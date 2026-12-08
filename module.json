@@ -1,9 +1,12 @@
 {
   "id": "grain-token-speed",
-  "title": "Token Speed (Grainserver)",
+  "title": "[Grainserver] Token Speed",
   "description": "Sets how fast tokens animate when they move. Change it under Configure Settings.",
   "version": "1.0.0",
-  "authors": [{ "name": "Adam" }],
-  "compatibility": { "minimum": "13", "verified": "13" },
-  "esmodules": ["main.js"]
+  "authors": [{ "name": "graindotpy" }],
+  "compatibility": { "minimum": "13", "verified": "13.351", "maximum": "13" },
+  "esmodules": ["scripts/main.mjs"],
+  "url": "https://github.com/graindotpy/foundry-token-speed",
+  "manifest": "https://github.com/graindotpy/foundry-token-speed/releases/latest/download/module.json",
+  "download": "https://github.com/graindotpy/foundry-token-speed/releases/latest/download/grain-token-speed.zip"
 }
