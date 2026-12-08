@@ -1,0 +1,9 @@
+{
+  "id": "grain-token-speed",
+  "title": "Token Speed (Grainserver)",
+  "description": "Sets how fast tokens animate when they move. Change it under Configure Settings.",
+  "version": "1.0.0",
+  "authors": [{ "name": "Adam" }],
+  "compatibility": { "minimum": "13", "verified": "13" },
+  "esmodules": ["main.js"]
+}
