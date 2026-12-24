@@ -2,7 +2,7 @@
 
 A tiny Foundry VTT module that sets how fast tokens animate when they move.
 
-- Foundry VTT v13 (tested on 13.351). Works with any game system.
+- Foundry VTT v13 and v14, from the same release (tested on 13.351 and 14.371). Works with any game system.
 
 ## Use
 
@@ -34,3 +34,6 @@ number, so it always goes up. Bump MAJOR.MINOR in `module.json` by hand when you
 ```
 npm test
 ```
+
+`node tests/live/run-live.mjs [instance]` is a smoke test that times real token moves in a private Foundry
+instance (FoundryKeeper's `fk-live` tool). It uses v13 unless `FK_LIVE_HOME` points at the v14 test folder.
