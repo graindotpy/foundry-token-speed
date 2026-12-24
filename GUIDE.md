@@ -24,4 +24,4 @@ The change applies straight away for everyone, because the GM sets it for the wh
 
 - Swimming, climbing and crawling tokens move at half this speed, which is Foundry's own rule.
 - It only changes the animation. It doesn't change how far a creature can move in its turn.
-- It works with any game system.
+- It works with any game system, on Foundry v13 or v14.
